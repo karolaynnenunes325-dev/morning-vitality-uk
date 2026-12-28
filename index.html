@@ -448,35 +448,5 @@ COMMENTS.forEach(function(c){
   document.getElementById('comments').hidden=false;
 });
 </script>
-<!-- Medição prelander Noxivam — colar antes de </head> -->
-<!-- Pixel existente "Afiliado Sortudo" 1535715221822822. Sem evento de compra. -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1535715221822822');
-(function(){
-  var q=new URLSearchParams(location.search);
-  var utm={utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',
-           utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||''};
-  fbq('track','PageView',utm);
-  document.addEventListener('DOMContentLoaded',function(){
-    document.querySelectorAll('a[href]').forEach(function(a){
-      var h=a.getAttribute('href')||'';
-      if(h.indexOf('yvhi5g1f.com')===-1) return; // só botões da loja (Everflow), link intacto
-      a.addEventListener('click',function(){
-        fbq('trackCustom','ClickToStore',Object.assign({},utm,
-          {button_text:(a.textContent||'').trim().slice(0,80)}));
-      });
-    });
-  });
-})();
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1535715221822822&ev=PageView&noscript=1"/></noscript>
-<!-- GA4: sem ID registrado — inserir gtag.js aqui quando o dono criar/fornecer o ID G-XXXX -->
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-H5RYJ36G8S"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-H5RYJ36G8S');document.addEventListener('click',function(e){var a=e.target.closest('a[href*="yvhi5g1f.com"]');if(a){gtag('event','click_to_store');if(window.fbq)fbq('trackCustom','ClickToStore')}});</script></body>
+</body>
 </html>
